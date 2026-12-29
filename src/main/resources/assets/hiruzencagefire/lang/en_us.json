@@ -1,0 +1,11 @@
+{
+  "key.categories.hiruzencagefire": "Hiruzen Cage & Fire",
+  "key.hiruzencagefire.skill_z": "Skill Z (Earth Dragon / Enma / Water Dragon)",
+  "key.hiruzencagefire.skill_x": "Skill X (Fire Dragon / Wind / Lightning)",
+  "key.hiruzencagefire.skill_c": "Ultimate C (Five Elements Great Combo)",
+  "entity.hiruzencagefire.earth_dragon": "Earth Dragon Bullet",
+  "entity.hiruzencagefire.water_dragon": "Water Dragon Bullet",
+  "entity.hiruzencagefire.enma_staff": "Adamantine Staff Enma",
+  "entity.hiruzencagefire.adamantine_cage": "Adamantine Prison Wall",
+  "entity.hiruzencagefire.electrified_puddle": "Electrified Puddle"
+}
