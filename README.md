@@ -1,5 +1,14 @@
 # 笼子加火 · 1.3.5
 
+## 版本下载（GitHub Releases）
+
+| Minecraft 版本 | 适用 Forge | 源码分支 | 下载页面 | JAR 文件名 |
+| --- | --- | --- | --- | --- |
+| 1.20.1 | 47.2.0+（已在 47.4.x 实例使用） | [`main`](https://github.com/6022140761023/hiruzen-cage-fire/tree/main) | [Release v1.3.5](https://github.com/6022140761023/hiruzen-cage-fire/releases/tag/v1.3.5) | `hiruzencagefire-1.3.5.jar` |
+| 1.19.2 | 43.5.2（另已对 43.3.0 做全量字节码链接核验） | [`1.19.2`](https://github.com/6022140761023/hiruzen-cage-fire/tree/1.19.2) | [Release v1.19.2-1.3.5](https://github.com/6022140761023/hiruzen-cage-fire/releases/tag/v1.19.2-1.3.5) | `hiruzencagefire-1.19.2-1.3.5.jar` |
+
+两套版本均为 v1.3.5，包含全部最新手感与视觉改动：0.2 秒笼子前摇与大风车触发窗口、取消锁笼的准星笼子加火（笼内仍 +40%）、亮红 + 亮黄尖角火舌火龙卷，以及土龙炎流约 7 格（±3.5 格）横向伤害判定。注意：**`Cave Horror Project` 等 1.20.1 包请下 1.20.1 的 JAR，`Something Is Wrong` 等 1.19.2 包请下 1.19.2 的 JAR，不要混装。**
+
 适用 Minecraft 1.20.1、Forge 47.2.0、Java 17。关闭游戏后，用 hiruzencagefire-1.3.5.jar 替换 mods 里的旧版。不要同时保留两个版本。联机协议仍为 3，客户端和服务端需一起换包。模型、火焰贴图和图标都在 JAR 内，无需另装 GeckoLib 或资源包。
 
 空手左键点空气切换形态，默认用 Z、X、C 施法，可在控制设置里改键。技能图标跟随键位，亮金边表示当前 X 可接组合技。小屏幕下图标会移到快捷栏左上方。
@@ -16,7 +25,7 @@
 - **横向判定半宽由 ±2.0 格加宽至 ±3.5 格**：`CastTimeline$Attack` 的 `sweep` 中 `MAGMA` 的 `halfWidth` 由 `2.0` 改为 `3.5`，沿推进方向的横向总判定宽度约 **7 格**（原约 4 格），推进方向与推进时刻不变。
 - **伤害与其它数值不变**：仍第 14 刻完成推进，每个目标每次释放最多受击一次，普通 20 / 笼内 26，点燃 7 秒与击退不变；客户端视觉（亮红 + 亮黄尖角火舌火龙卷，约 17 米火体 + 26 米地面火海）与 4.2 秒时长完全沿用 1.3.4。
 - **验证**：新增 `MAGMA_WIDTH` 偏轴探针（偏轴 2.8 格目标第 4 刻受 20 伤害、偏轴 6.0 格目标 0 伤害血量 100.0）并通过全部回归断言。对 1.3.4 JAR 比对：仅 `CastTimeline$Attack.class` 变化，其余所有 class 与贴图逐字节相同，联机协议仍为 `3`。
-- **移植说明**：同源码另有独立的 Minecraft **1.19.2（Forge 43.5.2）** 移植版，文件名为 `hiruzencagefire-1.19.2-1.3.5.jar`。
+- **移植说明**：Minecraft **1.19.2（Forge 43.5.2）** 移植版源码见 [`1.19.2` 分支](https://github.com/6022140761023/hiruzen-cage-fire/tree/1.19.2)，编译好的 JAR 在 [Release v1.19.2-1.3.5](https://github.com/6022140761023/hiruzen-cage-fire/releases/tag/v1.19.2-1.3.5) 下载。
 
 ## 1.3.4 改动：土龙炎流重做亮红 + 亮黄尖角火舌火龙卷
 
